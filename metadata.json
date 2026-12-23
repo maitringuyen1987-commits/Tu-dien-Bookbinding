@@ -1,0 +1,6 @@
+{
+  "name": "Từ điển & Sổ tay ngành Đóng sách",
+  "description": "Từ điển bách khoa, sơ đồ giải phẫu sách tương tác, sổ tay quy trình phục chế và phòng trắc nghiệm cho 67 thuật ngữ ngành Đóng sách và Bảo tồn sách.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

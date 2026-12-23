@@ -1,0 +1,951 @@
+[
+  {
+    "id": 1,
+    "group": "Nhóm 1: Bộ phận & Cấu trúc Sách",
+    "term_en": "Bookblock / Textblock",
+    "term_vi": "Khối ruột sách",
+    "image_file": "01_06_book_anatomy_overview.png",
+    "public_path": "/images/bookbinding/01_06_book_anatomy_overview.png",
+    "keywords": [
+      "bookblock",
+      "textblock",
+      "khối ruột sách",
+      "anatomy"
+    ],
+    "alt_text": "Bookblock / Textblock – Khối ruột sách"
+  },
+  {
+    "id": 2,
+    "group": "Nhóm 1: Bộ phận & Cấu trúc Sách",
+    "term_en": "Signature / Section",
+    "term_vi": "Tay sách / Tệp trang",
+    "image_file": "02_signature_section.png",
+    "public_path": "/images/bookbinding/02_signature_section.png",
+    "keywords": [
+      "signature",
+      "section",
+      "bifolia",
+      "tay sách",
+      "tệp trang"
+    ],
+    "alt_text": "Signature / Section – Tay sách / Tệp trang"
+  },
+  {
+    "id": 3,
+    "group": "Nhóm 1: Bộ phận & Cấu trúc Sách",
+    "term_en": "Endpaper / Flyleaf",
+    "term_vi": "Giấy tờ gác / Giấy lót bìa",
+    "image_file": "03_endpaper_flyleaf.png",
+    "public_path": "/images/bookbinding/03_endpaper_flyleaf.png",
+    "keywords": [
+      "endpaper",
+      "flyleaf",
+      "paste-down",
+      "giấy gác",
+      "giấy lót bìa"
+    ],
+    "alt_text": "Endpaper / Flyleaf – Giấy tờ gác / Giấy lót bìa"
+  },
+  {
+    "id": 4,
+    "group": "Nhóm 1: Bộ phận & Cấu trúc Sách",
+    "term_en": "Endband, Headband & Footband",
+    "term_vi": "Dải đầu gáy sách",
+    "image_file": "04_05_endband_headcap.png",
+    "public_path": "/images/bookbinding/04_05_endband_headcap.png",
+    "keywords": [
+      "endband",
+      "headband",
+      "footband",
+      "tailband",
+      "dải đầu gáy"
+    ],
+    "alt_text": "Endband, Headband & Footband – Dải đầu gáy sách"
+  },
+  {
+    "id": 5,
+    "group": "Nhóm 1: Bộ phận & Cấu trúc Sách",
+    "term_en": "Head-cap",
+    "term_vi": "Mũ gáy sách / Nếp da đầu gáy",
+    "image_file": "04_05_endband_headcap.png",
+    "public_path": "/images/bookbinding/04_05_endband_headcap.png",
+    "keywords": [
+      "head-cap",
+      "headcap",
+      "mũ gáy sách"
+    ],
+    "alt_text": "Head-cap – Mũ gáy sách / Nếp da đầu gáy"
+  },
+  {
+    "id": 6,
+    "group": "Nhóm 1: Bộ phận & Cấu trúc Sách",
+    "term_en": "Fore-edge, Head, Foot",
+    "term_vi": "Các cạnh sách",
+    "image_file": "01_06_book_anatomy_overview.png",
+    "public_path": "/images/bookbinding/01_06_book_anatomy_overview.png",
+    "keywords": [
+      "fore-edge",
+      "head",
+      "foot",
+      "tail",
+      "các cạnh sách"
+    ],
+    "alt_text": "Fore-edge, Head, Foot – Các cạnh sách"
+  },
+  {
+    "id": 7,
+    "group": "Nhóm 2: Kỹ thuật Khâu & Cấu trúc Gáy",
+    "term_en": "Kettle-stitch",
+    "term_vi": "Mũi khâu móc xích / Mũi khóa",
+    "image_file": "07_kettle_stitch.png",
+    "public_path": "/images/bookbinding/07_kettle_stitch.png",
+    "keywords": [
+      "kettle-stitch",
+      "kettle stitch",
+      "mũi khâu móc xích",
+      "mũi khóa"
+    ],
+    "alt_text": "Kettle-stitch – Mũi khâu móc xích / Mũi khóa"
+  },
+  {
+    "id": 8,
+    "group": "Nhóm 2: Kỹ thuật Khâu & Cấu trúc Gáy",
+    "term_en": "Cords & Tapes",
+    "term_vi": "Gân gờ & Băng vải khâu",
+    "image_file": "08_cords_and_tapes.png",
+    "public_path": "/images/bookbinding/08_cords_and_tapes.png",
+    "keywords": [
+      "cords",
+      "tapes",
+      "gân gờ",
+      "băng vải khâu"
+    ],
+    "alt_text": "Cords & Tapes – Gân gờ & Băng vải khâu"
+  },
+  {
+    "id": 9,
+    "group": "Nhóm 2: Kỹ thuật Khâu & Cấu trúc Gáy",
+    "term_en": "Bone folder",
+    "term_vi": "Cây miết nếp / Thước gấp",
+    "image_file": "09_bone_folder.png",
+    "public_path": "/images/bookbinding/09_bone_folder.png",
+    "keywords": [
+      "bone folder",
+      "cây miết nếp",
+      "thước gấp"
+    ],
+    "alt_text": "Bone folder – Cây miết nếp / Thước gấp"
+  },
+  {
+    "id": 10,
+    "group": "Nhóm 3: Kỹ thuật Định hình & Đóng Bìa",
+    "term_en": "Rounding & Backing",
+    "term_vi": "Bo tròn gáy & Nén tạo gờ vai",
+    "image_file": "10_rounding_and_backing.png",
+    "public_path": "/images/bookbinding/10_rounding_and_backing.png",
+    "keywords": [
+      "rounding",
+      "backing",
+      "shoulder",
+      "bo tròn gáy",
+      "gờ vai"
+    ],
+    "alt_text": "Rounding & Backing – Bo tròn gáy & Nén tạo gờ vai"
+  },
+  {
+    "id": 11,
+    "group": "Nhóm 3: Kỹ thuật Định hình & Đóng Bìa",
+    "term_en": "Paring / Paring leather",
+    "term_vi": "Lạng mỏng mép da",
+    "image_file": "11_paring_leather.png",
+    "public_path": "/images/bookbinding/11_paring_leather.png",
+    "keywords": [
+      "paring",
+      "paring leather",
+      "lạng mỏng mép da"
+    ],
+    "alt_text": "Paring / Paring leather – Lạng mỏng mép da"
+  },
+  {
+    "id": 12,
+    "group": "Nhóm 3: Kỹ thuật Định hình & Đóng Bìa",
+    "term_en": "Re-backing",
+    "term_vi": "Phục chế dán lại gáy sách cổ",
+    "image_file": "12_re_backing.png",
+    "public_path": "/images/bookbinding/12_re_backing.png",
+    "keywords": [
+      "re-backing",
+      "rebacking",
+      "dán lại gáy sách cổ"
+    ],
+    "alt_text": "Re-backing – Phục chế dán lại gáy sách cổ"
+  },
+  {
+    "id": 13,
+    "group": "Nhóm 3: Kỹ thuật Định hình & Đóng Bìa",
+    "term_en": "Hollow back",
+    "term_vi": "Gáy rỗng / Gáy hở",
+    "image_file": "13_hollow_back.png",
+    "public_path": "/images/bookbinding/13_hollow_back.png",
+    "keywords": [
+      "hollow back",
+      "gáy rỗng",
+      "gáy hở"
+    ],
+    "alt_text": "Hollow back – Gáy rỗng / Gáy hở"
+  },
+  {
+    "id": 14,
+    "group": "Nhóm 3: Kỹ thuật Định hình & Đóng Bìa",
+    "term_en": "Mitring / Mitred corners",
+    "term_vi": "Gọt vát góc bìa da",
+    "image_file": "14_mitred_corners.png",
+    "public_path": "/images/bookbinding/14_mitred_corners.png",
+    "keywords": [
+      "mitring",
+      "mitred corners",
+      "gọt vát góc bìa da"
+    ],
+    "alt_text": "Mitring / Mitred corners – Gọt vát góc bìa da"
+  },
+  {
+    "id": 15,
+    "group": "Nhóm 4: Kỹ thuật Hoàn thiện & Phục chế Giấy",
+    "term_en": "Blind tooling",
+    "term_vi": "Ép nhiệt chìm / Ép kim chìm",
+    "image_file": "15_blind_tooling.png",
+    "public_path": "/images/bookbinding/15_blind_tooling.png",
+    "keywords": [
+      "blind tooling",
+      "ép nhiệt chìm",
+      "ép kim chìm"
+    ],
+    "alt_text": "Blind tooling – Ép nhiệt chìm / Ép kim chìm"
+  },
+  {
+    "id": 16,
+    "group": "Nhóm 4: Kỹ thuật Hoàn thiện & Phục chế Giấy",
+    "term_en": "Gilding & Glaire",
+    "term_vi": "Mạ vàng & Keo kết dính lòng trắng trứng",
+    "image_file": "16_gilding_and_glaire.png",
+    "public_path": "/images/bookbinding/16_gilding_and_glaire.png",
+    "keywords": [
+      "gilding",
+      "glaire",
+      "gold leaf",
+      "mạ vàng"
+    ],
+    "alt_text": "Gilding & Glaire – Mạ vàng & Keo kết dính lòng trắng trứng"
+  },
+  {
+    "id": 17,
+    "group": "Nhóm 4: Kỹ thuật Hoàn thiện & Phục chế Giấy",
+    "term_en": "Re-sizing",
+    "term_vi": "Tráng keo gia cường giấy",
+    "image_file": "17_re_sizing.png",
+    "public_path": "/images/bookbinding/17_re_sizing.png",
+    "keywords": [
+      "re-sizing",
+      "resizing",
+      "gelatin bath",
+      "tráng keo gia cường"
+    ],
+    "alt_text": "Re-sizing – Tráng keo gia cường giấy"
+  },
+  {
+    "id": 18,
+    "group": "Nhóm 4: Kỹ thuật Hoàn thiện & Phục chế Giấy",
+    "term_en": "Guarding",
+    "term_vi": "Dán dải gia cố nếp gấp tay sách",
+    "image_file": "18_guarding.png",
+    "public_path": "/images/bookbinding/18_guarding.png",
+    "keywords": [
+      "guarding",
+      "japanese tissue",
+      "gia cố nếp gấp"
+    ],
+    "alt_text": "Guarding – Dán dải gia cố nếp gấp tay sách"
+  },
+  {
+    "id": 19,
+    "group": "Nhóm 5: Dụng cụ & Thiết bị Xưởng",
+    "term_en": "Sewing Frame",
+    "term_vi": "Khung khâu gáy sách",
+    "image_file": "19_sewing_frame.png",
+    "public_path": "/images/bookbinding/19_sewing_frame.png",
+    "keywords": [
+      "sewing frame",
+      "khung khâu gáy sách"
+    ],
+    "alt_text": "Sewing Frame – Khung khâu gáy sách"
+  },
+  {
+    "id": 20,
+    "group": "Nhóm 5: Dụng cụ & Thiết bị Xưởng",
+    "term_en": "Cutting Plough",
+    "term_vi": "Dao xả / Dao gọt cạnh chuyên dụng",
+    "image_file": "20_cutting_plough.png",
+    "public_path": "/images/bookbinding/20_cutting_plough.png",
+    "keywords": [
+      "cutting plough",
+      "lying press",
+      "dao xả",
+      "dao gọt cạnh"
+    ],
+    "alt_text": "Cutting Plough – Dao xả / Dao gọt cạnh chuyên dụng"
+  },
+  {
+    "id": 21,
+    "group": "Nhóm 5: Dụng cụ & Thiết bị Xưởng",
+    "term_en": "Finishing Press / Standing Press",
+    "term_vi": "Máy ép gỗ / Ép nén sách",
+    "image_file": "21_finishing_standing_press.png",
+    "public_path": "/images/bookbinding/21_finishing_standing_press.png",
+    "keywords": [
+      "finishing press",
+      "standing press",
+      "máy ép gỗ",
+      "ép nén sách"
+    ],
+    "alt_text": "Finishing Press / Standing Press – Máy ép gỗ / Ép nén sách"
+  },
+  {
+    "id": 22,
+    "group": "Nhóm 5: Dụng cụ & Thiết bị Xưởng",
+    "term_en": "Pallet & Fillet",
+    "term_vi": "Khuôn đè bánh xe / Thanh ép mạ vàng",
+    "image_file": "22_pallet_and_fillet.png",
+    "public_path": "/images/bookbinding/22_pallet_and_fillet.png",
+    "keywords": [
+      "pallet",
+      "fillet",
+      "khuôn bánh xe",
+      "thanh ép mạ vàng"
+    ],
+    "alt_text": "Pallet & Fillet – Khuôn đè bánh xe / Thanh ép mạ vàng"
+  },
+  {
+    "id": 23,
+    "group": "Nhóm 5: Dụng cụ & Thiết bị Xưởng",
+    "term_en": "Band Nippers",
+    "term_vi": "Kìm kẹp gân da",
+    "image_file": "23_band_nippers.png",
+    "public_path": "/images/bookbinding/23_band_nippers.png",
+    "keywords": [
+      "band nippers",
+      "kìm kẹp gân da"
+    ],
+    "alt_text": "Band Nippers – Kìm kẹp gân da"
+  },
+  {
+    "id": 24,
+    "group": "Nhóm 6: Vật liệu, Chất liệu & Keo dán",
+    "term_en": "Vellum / Parchment",
+    "term_vi": "Giấy da động vật",
+    "image_file": "24_vellum_parchment.png",
+    "public_path": "/images/bookbinding/24_vellum_parchment.png",
+    "keywords": [
+      "vellum",
+      "parchment",
+      "giấy da động vật"
+    ],
+    "alt_text": "Vellum / Parchment – Giấy da động vật"
+  },
+  {
+    "id": 25,
+    "group": "Nhóm 6: Vật liệu, Chất liệu & Keo dán",
+    "term_en": "Morocco, Calf & Russia Leather",
+    "term_vi": "Các loại da thuộc bọc bìa cổ",
+    "image_file": "25_morocco_calf_russia_leather.png",
+    "public_path": "/images/bookbinding/25_morocco_calf_russia_leather.png",
+    "keywords": [
+      "morocco",
+      "calf",
+      "russia leather",
+      "da thuộc"
+    ],
+    "alt_text": "Morocco, Calf & Russia Leather – Các loại da thuộc bọc bìa cổ"
+  },
+  {
+    "id": 26,
+    "group": "Nhóm 6: Vật liệu, Chất liệu & Keo dán",
+    "term_en": "Wheat Starch Paste",
+    "term_vi": "Hồ tinh bột mì / Hồ trắng",
+    "image_file": "26_wheat_starch_paste.png",
+    "public_path": "/images/bookbinding/26_wheat_starch_paste.png",
+    "keywords": [
+      "wheat starch paste",
+      "hồ tinh bột mì",
+      "hồ trắng"
+    ],
+    "alt_text": "Wheat Starch Paste – Hồ tinh bột mì / Hồ trắng"
+  },
+  {
+    "id": 27,
+    "group": "Nhóm 6: Vật liệu, Chất liệu & Keo dán",
+    "term_en": "Gelatin / Isinglass",
+    "term_vi": "Gelatin gia cường giấy",
+    "image_file": "27_gelatin_isinglass.png",
+    "public_path": "/images/bookbinding/27_gelatin_isinglass.png",
+    "keywords": [
+      "gelatin",
+      "isinglass",
+      "keo bong bóng cá"
+    ],
+    "alt_text": "Gelatin / Isinglass – Gelatin gia cường giấy"
+  },
+  {
+    "id": 28,
+    "group": "Nhóm 6: Vật liệu, Chất liệu & Keo dán",
+    "term_en": "Mull / Super / Gauze",
+    "term_vi": "Vải gạc gia cố gáy",
+    "image_file": "28_mull_super_gauze.png",
+    "public_path": "/images/bookbinding/28_mull_super_gauze.png",
+    "keywords": [
+      "mull",
+      "super",
+      "gauze",
+      "crash",
+      "vải gạc"
+    ],
+    "alt_text": "Mull / Super / Gauze – Vải gạc gia cố gáy"
+  },
+  {
+    "id": 29,
+    "group": "Nhóm 6: Vật liệu, Chất liệu & Keo dán",
+    "term_en": "PVA (Polyvinyl Acetate)",
+    "term_vi": "Keo đóng sách hiện đại",
+    "image_file": "29_pva_adhesive.png",
+    "public_path": "/images/bookbinding/29_pva_adhesive.png",
+    "keywords": [
+      "pva",
+      "polyvinyl acetate",
+      "keo đóng sách"
+    ],
+    "alt_text": "PVA (Polyvinyl Acetate) – Keo đóng sách hiện đại"
+  },
+  {
+    "id": 30,
+    "group": "Nhóm 7: Bệnh học Sách & Hư hại",
+    "term_en": "Cockling / Warping",
+    "term_vi": "Sự co rúm / Vênh bẹt bề mặt",
+    "image_file": "30_cockling_warping.png",
+    "public_path": "/images/bookbinding/30_cockling_warping.png",
+    "keywords": [
+      "cockling",
+      "warping",
+      "co rúm",
+      "vênh bìa"
+    ],
+    "alt_text": "Cockling / Warping – Sự co rúm / Vênh bẹt bề mặt"
+  },
+  {
+    "id": 31,
+    "group": "Nhóm 7: Bệnh học Sách & Hư hại",
+    "term_en": "Foxing",
+    "term_vi": "Vết ố cáo / Ô-xít hóa sắt & nấm mốc",
+    "image_file": "31_foxing.png",
+    "public_path": "/images/bookbinding/31_foxing.png",
+    "keywords": [
+      "foxing",
+      "vết ố cáo",
+      "nấm mốc"
+    ],
+    "alt_text": "Foxing – Vết ố cáo / Ô-xít hóa sắt & nấm mốc"
+  },
+  {
+    "id": 32,
+    "group": "Nhóm 7: Bệnh học Sách & Hư hại",
+    "term_en": "Red Rot",
+    "term_vi": "Bệnh thoái hóa mùn da đỏ",
+    "image_file": "32_red_rot.png",
+    "public_path": "/images/bookbinding/32_red_rot.png",
+    "keywords": [
+      "red rot",
+      "mùn da đỏ"
+    ],
+    "alt_text": "Red Rot – Bệnh thoái hóa mùn da đỏ"
+  },
+  {
+    "id": 33,
+    "group": "Nhóm 7: Bệnh học Sách & Hư hại",
+    "term_en": "Acid Decay / Acidic Paper",
+    "term_vi": "Giấy mục giòn do Axit",
+    "image_file": "33_acid_decay_paper.png",
+    "public_path": "/images/bookbinding/33_acid_decay_paper.png",
+    "keywords": [
+      "acid decay",
+      "acidic paper",
+      "giấy mục giòn",
+      "lignin"
+    ],
+    "alt_text": "Acid Decay / Acidic Paper – Giấy mục giòn do Axit"
+  },
+  {
+    "id": 34,
+    "group": "Nhóm 7: Bệnh học Sách & Hư hại",
+    "term_en": "Worm-holes",
+    "term_vi": "Lỗ mọt đục & Hư hại sinh học",
+    "image_file": "34_worm_holes.png",
+    "public_path": "/images/bookbinding/34_worm_holes.png",
+    "keywords": [
+      "worm-holes",
+      "worm holes",
+      "lỗ mọt đục"
+    ],
+    "alt_text": "Worm-holes – Lỗ mọt đục & Hư hại sinh học"
+  },
+  {
+    "id": 35,
+    "group": "Nhóm 8: Phong cách & Kết cấu Lịch sử",
+    "term_en": "Coptic Binding",
+    "term_vi": "Đóng sách phong cách Coptic",
+    "image_file": "35_coptic_binding.png",
+    "public_path": "/images/bookbinding/35_coptic_binding.png",
+    "keywords": [
+      "coptic binding",
+      "coptic",
+      "gáy hở"
+    ],
+    "alt_text": "Coptic Binding – Đóng sách phong cách Coptic"
+  },
+  {
+    "id": 36,
+    "group": "Nhóm 8: Phong cách & Kết cấu Lịch sử",
+    "term_en": "Long Stitch",
+    "term_vi": "Mũi khâu gáy dài",
+    "image_file": "36_long_stitch.png",
+    "public_path": "/images/bookbinding/36_long_stitch.png",
+    "keywords": [
+      "long stitch",
+      "mũi khâu gáy dài"
+    ],
+    "alt_text": "Long Stitch – Mũi khâu gáy dài"
+  },
+  {
+    "id": 37,
+    "group": "Nhóm 8: Phong cách & Kết cấu Lịch sử",
+    "term_en": "Split Board Binding",
+    "term_vi": "Đóng sách bìa nén tách lớp",
+    "image_file": "37_split_board_binding.png",
+    "public_path": "/images/bookbinding/37_split_board_binding.png",
+    "keywords": [
+      "split board",
+      "bìa nén tách lớp"
+    ],
+    "alt_text": "Split Board Binding – Đóng sách bìa nén tách lớp"
+  },
+  {
+    "id": 38,
+    "group": "Nhóm 8: Phong cách & Kết cấu Lịch sử",
+    "term_en": "Case Binding",
+    "term_vi": "Đóng sách bìa rời / Bìa cased",
+    "image_file": "38_case_binding.png",
+    "public_path": "/images/bookbinding/38_case_binding.png",
+    "keywords": [
+      "case binding",
+      "hardcover case",
+      "bìa rời"
+    ],
+    "alt_text": "Case Binding – Đóng sách bìa rời / Bìa cased"
+  },
+  {
+    "id": 39,
+    "group": "Nhóm 9: Trang trí Bề mặt & Hoàn thiện Nâng cao",
+    "term_en": "Gauffering / Gauffred Edges",
+    "term_vi": "Dập chạm khắc cạnh mạ vàng",
+    "image_file": "39_gauffred_edges.png",
+    "public_path": "/images/bookbinding/39_gauffred_edges.png",
+    "keywords": [
+      "gauffering",
+      "gauffred edges",
+      "chạm khắc cạnh mạ vàng"
+    ],
+    "alt_text": "Gauffering / Gauffred Edges – Dập chạm khắc cạnh mạ vàng"
+  },
+  {
+    "id": 40,
+    "group": "Nhóm 9: Trang trí Bề mặt & Hoàn thiện Nâng cao",
+    "term_en": "Marbling / Marbled Edges",
+    "term_vi": "Nhuộm vân đá hoa cương",
+    "image_file": "40_marbled_edges.png",
+    "public_path": "/images/bookbinding/40_marbled_edges.png",
+    "keywords": [
+      "marbling",
+      "marbled edges",
+      "vân đá hoa cương"
+    ],
+    "alt_text": "Marbling / Marbled Edges – Nhuộm vân đá hoa cương"
+  },
+  {
+    "id": 41,
+    "group": "Nhóm 9: Trang trí Bề mặt & Hoàn thiện Nâng cao",
+    "term_en": "Paste-washing",
+    "term_vi": "Rửa nước hồ chuẩn bị mạ",
+    "image_file": "41_paste_washing.png",
+    "public_path": "/images/bookbinding/41_paste_washing.png",
+    "keywords": [
+      "paste-washing",
+      "paste washing",
+      "rửa nước hồ"
+    ],
+    "alt_text": "Paste-washing – Rửa nước hồ chuẩn bị mạ"
+  },
+  {
+    "id": 42,
+    "group": "Nhóm 9: Trang trí Bề mặt & Hoàn thiện Nâng cao",
+    "term_en": "Polishing Iron",
+    "term_vi": "Bàn ủi da bóng nhiệt",
+    "image_file": "42_polishing_iron.png",
+    "public_path": "/images/bookbinding/42_polishing_iron.png",
+    "keywords": [
+      "polishing iron",
+      "bàn ủi da bóng nhiệt"
+    ],
+    "alt_text": "Polishing Iron – Bàn ủi da bóng nhiệt"
+  },
+  {
+    "id": 43,
+    "group": "Nhóm 9: Trang trí Bề mặt & Hoàn thiện Nâng cao",
+    "term_en": "Giggering",
+    "term_vi": "Thao tác miết nếp kim loại nóng",
+    "image_file": "43_giggering.png",
+    "public_path": "/images/bookbinding/43_giggering.png",
+    "keywords": [
+      "giggering",
+      "miết nếp kim loại nóng"
+    ],
+    "alt_text": "Giggering – Thao tác miết nếp kim loại nóng"
+  },
+  {
+    "id": 44,
+    "group": "Nhóm 10: Phục chế Giấy & Hóa chất Nâng cao",
+    "term_en": "Deacidification",
+    "term_vi": "Khử axit trung hòa giấy",
+    "image_file": "44_deacidification.png",
+    "public_path": "/images/bookbinding/44_deacidification.png",
+    "keywords": [
+      "deacidification",
+      "khử axit",
+      "bicarbonate"
+    ],
+    "alt_text": "Deacidification – Khử axit trung hòa giấy"
+  },
+  {
+    "id": 45,
+    "group": "Nhóm 10: Phục chế Giấy & Hóa chất Nâng cao",
+    "term_en": "Leaf Casting",
+    "term_vi": "Vá giấy bằng bọt nén thủy lực",
+    "image_file": "45_leaf_casting.png",
+    "public_path": "/images/bookbinding/45_leaf_casting.png",
+    "keywords": [
+      "leaf casting",
+      "bọt nén thủy lực"
+    ],
+    "alt_text": "Leaf Casting – Vá giấy bằng bọt nén thủy lực"
+  },
+  {
+    "id": 46,
+    "group": "Nhóm 10: Phục chế Giấy & Hóa chất Nâng cao",
+    "term_en": "Encapsulation",
+    "term_vi": "Bọc màng bảo vệ Mylar/Polyester",
+    "image_file": "46_encapsulation.png",
+    "public_path": "/images/bookbinding/46_encapsulation.png",
+    "keywords": [
+      "encapsulation",
+      "mylar",
+      "polyester"
+    ],
+    "alt_text": "Encapsulation – Bọc màng bảo vệ Mylar/Polyester"
+  },
+  {
+    "id": 47,
+    "group": "Nhóm 10: Phục chế Giấy & Hóa chất Nâng cao",
+    "term_en": "De-lining / Un-mounting",
+    "term_vi": "Bóc tách lớp bồi cũ",
+    "image_file": "47_de_lining_unmounting.png",
+    "public_path": "/images/bookbinding/47_de_lining_unmounting.png",
+    "keywords": [
+      "de-lining",
+      "un-mounting",
+      "bóc tách lớp bồi cũ"
+    ],
+    "alt_text": "De-lining / Un-mounting – Bóc tách lớp bồi cũ"
+  },
+  {
+    "id": 48,
+    "group": "Nhóm 11: Cấu trúc Khớp Nối & Gắn Bìa Chuyên sâu",
+    "term_en": "Tight Back",
+    "term_vi": "Gáy dính / Gáy sát",
+    "image_file": "48_tight_back.png",
+    "public_path": "/images/bookbinding/48_tight_back.png",
+    "keywords": [
+      "tight back",
+      "gáy dính",
+      "gáy sát"
+    ],
+    "alt_text": "Tight Back – Gáy dính / Gáy sát"
+  },
+  {
+    "id": 49,
+    "group": "Nhóm 11: Cấu trúc Khớp Nối & Gắn Bìa Chuyên sâu",
+    "term_en": "French Joint / Groove",
+    "term_vi": "Khớp mở rộng kiểu Pháp",
+    "image_file": "49_french_joint_groove.png",
+    "public_path": "/images/bookbinding/49_french_joint_groove.png",
+    "keywords": [
+      "french joint",
+      "groove",
+      "khớp mở rộng kiểu pháp"
+    ],
+    "alt_text": "French Joint / Groove – Khớp mở rộng kiểu Pháp"
+  },
+  {
+    "id": 50,
+    "group": "Nhóm 11: Cấu trúc Khớp Nối & Gắn Bìa Chuyên sâu",
+    "term_en": "Lacing-in / Board Lacing",
+    "term_vi": "Xỏ dây gân gắn bìa",
+    "image_file": "50_lacing_in_board.png",
+    "public_path": "/images/bookbinding/50_lacing_in_board.png",
+    "keywords": [
+      "lacing-in",
+      "board lacing",
+      "xỏ dây gân"
+    ],
+    "alt_text": "Lacing-in / Board Lacing – Xỏ dây gân gắn bìa"
+  },
+  {
+    "id": 51,
+    "group": "Nhóm 11: Cấu trúc Khớp Nối & Gắn Bìa Chuyên sâu",
+    "term_en": "Inborden / Cut in boards",
+    "term_vi": "Gọt mép khi đã gắn bìa",
+    "image_file": "51_cut_in_boards.png",
+    "public_path": "/images/bookbinding/51_cut_in_boards.png",
+    "keywords": [
+      "inborden",
+      "cut in boards",
+      "gọt mép khi đã gắn bìa"
+    ],
+    "alt_text": "Inborden / Cut in boards – Gọt mép khi đã gắn bìa"
+  },
+  {
+    "id": 52,
+    "group": "Nhóm 12: Tiêu chuẩn Phục chế & Quản lý Xưởng",
+    "term_en": "Reversibility",
+    "term_vi": "Tính hoàn nguyên / Có thể đảo ngược",
+    "image_file": "52_reversibility.png",
+    "public_path": "/images/bookbinding/52_reversibility.png",
+    "keywords": [
+      "reversibility",
+      "tính hoàn nguyên"
+    ],
+    "alt_text": "Reversibility – Tính hoàn nguyên / Có thể đảo ngược"
+  },
+  {
+    "id": 53,
+    "group": "Nhóm 12: Tiêu chuẩn Phục chế & Quản lý Xưởng",
+    "term_en": "Condition Report",
+    "term_vi": "Báo cáo khảo sát tình trạng hiện trạng",
+    "image_file": "53_condition_report.png",
+    "public_path": "/images/bookbinding/53_condition_report.png",
+    "keywords": [
+      "condition report",
+      "báo cáo khảo sát"
+    ],
+    "alt_text": "Condition Report – Báo cáo khảo sát tình trạng hiện trạng"
+  },
+  {
+    "id": 54,
+    "group": "Nhóm 12: Tiêu chuẩn Phục chế & Quản lý Xưởng",
+    "term_en": "Treatment Proposal",
+    "term_vi": "Đề xuất phương án phục chế",
+    "image_file": "54_treatment_proposal.png",
+    "public_path": "/images/bookbinding/54_treatment_proposal.png",
+    "keywords": [
+      "treatment proposal",
+      "phương án phục chế"
+    ],
+    "alt_text": "Treatment Proposal – Đề xuất phương án phục chế"
+  },
+  {
+    "id": 55,
+    "group": "Nhóm 12: Tiêu chuẩn Phục chế & Quản lý Xưởng",
+    "term_en": "Photographic Documentation",
+    "term_vi": "Hồ sơ hình ảnh phục chế",
+    "image_file": "55_photographic_documentation.png",
+    "public_path": "/images/bookbinding/55_photographic_documentation.png",
+    "keywords": [
+      "photographic documentation",
+      "hồ sơ hình ảnh"
+    ],
+    "alt_text": "Photographic Documentation – Hồ sơ hình ảnh phục chế"
+  },
+  {
+    "id": 56,
+    "group": "Bổ sung: Loại hình đóng sách",
+    "term_en": "Non-adhesive vs. Adhesive Bindings",
+    "term_vi": "Đóng sách không dùng keo vs. dùng keo",
+    "image_file": "56_non_adhesive_vs_adhesive.png",
+    "public_path": "/images/bookbinding/56_non_adhesive_vs_adhesive.png",
+    "keywords": [
+      "non-adhesive",
+      "adhesive binding",
+      "không dùng keo"
+    ],
+    "alt_text": "Non-adhesive vs. Adhesive Bindings – Đóng sách không dùng keo vs. dùng keo"
+  },
+  {
+    "id": 57,
+    "group": "Bổ sung: Loại hình đóng sách",
+    "term_en": "Pamphlet Stitch",
+    "term_vi": "Mũi khâu tập đơn",
+    "image_file": "57_pamphlet_stitch.png",
+    "public_path": "/images/bookbinding/57_pamphlet_stitch.png",
+    "keywords": [
+      "pamphlet stitch",
+      "mũi khâu tập đơn"
+    ],
+    "alt_text": "Pamphlet Stitch – Mũi khâu tập đơn"
+  },
+  {
+    "id": 58,
+    "group": "Bổ sung: Loại hình đóng sách",
+    "term_en": "Stab Binding / Japanese Stab Binding",
+    "term_vi": "Khâu lề kiểu Nhật",
+    "image_file": "58_japanese_stab_binding.png",
+    "public_path": "/images/bookbinding/58_japanese_stab_binding.png",
+    "keywords": [
+      "stab binding",
+      "japanese stab binding",
+      "khâu lề kiểu nhật"
+    ],
+    "alt_text": "Stab Binding / Japanese Stab Binding – Khâu lề kiểu Nhật"
+  },
+  {
+    "id": 59,
+    "group": "Bổ sung: Loại hình đóng sách",
+    "term_en": "Medieval Limp Binding",
+    "term_vi": "Đóng bìa mềm thời Trung cổ",
+    "image_file": "59_medieval_limp_binding.png",
+    "public_path": "/images/bookbinding/59_medieval_limp_binding.png",
+    "keywords": [
+      "medieval limp binding",
+      "bìa mềm trung cổ"
+    ],
+    "alt_text": "Medieval Limp Binding – Đóng bìa mềm thời Trung cổ"
+  },
+  {
+    "id": 60,
+    "group": "Bổ sung: Loại hình đóng sách",
+    "term_en": "Perfect Binding",
+    "term_vi": "Đóng keo nhiệt / Bìa mềm công nghiệp",
+    "image_file": "60_perfect_binding.png",
+    "public_path": "/images/bookbinding/60_perfect_binding.png",
+    "keywords": [
+      "perfect binding",
+      "đóng keo nhiệt"
+    ],
+    "alt_text": "Perfect Binding – Đóng keo nhiệt / Bìa mềm công nghiệp"
+  },
+  {
+    "id": 61,
+    "group": "Bổ sung: Loại hình đóng sách",
+    "term_en": "Rib / Raised Rib & Fake Rib",
+    "term_vi": "Gân nổi gáy sách & Gân giả",
+    "image_file": "61_raised_rib_fake_rib.png",
+    "public_path": "/images/bookbinding/61_raised_rib_fake_rib.png",
+    "keywords": [
+      "raised rib",
+      "fake rib",
+      "raised bands",
+      "gân nổi",
+      "gân giả"
+    ],
+    "alt_text": "Rib / Raised Rib & Fake Rib – Gân nổi gáy sách & Gân giả"
+  },
+  {
+    "id": 62,
+    "group": "Bổ sung: Loại hình đóng sách",
+    "term_en": "Hinge",
+    "term_vi": "Khớp gập bìa / Bản lề bìa",
+    "image_file": "62_hinge.png",
+    "public_path": "/images/bookbinding/62_hinge.png",
+    "keywords": [
+      "hinge",
+      "khớp gập bìa",
+      "bản lề bìa"
+    ],
+    "alt_text": "Hinge – Khớp gập bìa / Bản lề bìa"
+  },
+  {
+    "id": 63,
+    "group": "Bổ sung: Loại hình đóng sách",
+    "term_en": "Slot",
+    "term_vi": "Khe xẻ gáy sách",
+    "image_file": "63_slot.png",
+    "public_path": "/images/bookbinding/63_slot.png",
+    "keywords": [
+      "slot",
+      "khe xẻ gáy sách"
+    ],
+    "alt_text": "Slot – Khe xẻ gáy sách"
+  },
+  {
+    "id": 64,
+    "group": "Bổ sung: Loại hình đóng sách",
+    "term_en": "German / Bradel Binding",
+    "term_vi": "Đóng bìa kiểu Đức / Bradel",
+    "image_file": "64_bradel_binding.png",
+    "public_path": "/images/bookbinding/64_bradel_binding.png",
+    "keywords": [
+      "german binding",
+      "bradel binding",
+      "đóng bìa kiểu đức"
+    ],
+    "alt_text": "German / Bradel Binding – Đóng bìa kiểu Đức / Bradel"
+  },
+  {
+    "id": 65,
+    "group": "Bổ sung: Loại hình đóng sách",
+    "term_en": "Springback Binding / Ledger Binding",
+    "term_vi": "Đóng gáy bật Springback / Sổ kế toán",
+    "image_file": "65_springback_binding.png",
+    "public_path": "/images/bookbinding/65_springback_binding.png",
+    "keywords": [
+      "springback",
+      "ledger binding",
+      "sổ kế toán"
+    ],
+    "alt_text": "Springback Binding / Ledger Binding – Đóng gáy bật Springback / Sổ kế toán"
+  },
+  {
+    "id": 66,
+    "group": "Bổ sung: Loại hình đóng sách",
+    "term_en": "Mechanical Bindings: Screw, Coil & Saddle Stitch",
+    "term_vi": "Đóng cơ khí: Ốc vít, Lò xo & Dập ghim",
+    "image_file": "66_mechanical_bindings.png",
+    "public_path": "/images/bookbinding/66_mechanical_bindings.png",
+    "keywords": [
+      "mechanical binding",
+      "screw bound",
+      "coil bound",
+      "saddle stitch"
+    ],
+    "alt_text": "Mechanical Bindings: Screw, Coil & Saddle Stitch – Đóng cơ khí: Ốc vít, Lò xo & Dập ghim"
+  },
+  {
+    "id": 67,
+    "group": "Bổ sung: Loại hình đóng sách",
+    "term_en": "Press Categories: Commercial, Small Press & Fine Press",
+    "term_vi": "Phân hạng Ấn bản In ấn",
+    "image_file": "67_press_categories.png",
+    "public_path": "/images/bookbinding/67_press_categories.png",
+    "keywords": [
+      "commercial press",
+      "small press",
+      "fine press",
+      "phân hạng ấn bản"
+    ],
+    "alt_text": "Press Categories: Commercial, Small Press & Fine Press – Phân hạng Ấn bản In ấn"
+  }
+]
